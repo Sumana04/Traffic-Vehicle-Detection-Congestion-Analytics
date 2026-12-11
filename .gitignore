@@ -1,6 +1,7 @@
 __pycache__
 .streamlit
 venv
-data
+data/**/*.mp4
+data/**/*.webm
 outputs/*.mp4
 outputs/*.avi
