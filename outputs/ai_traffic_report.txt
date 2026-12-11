@@ -1,0 +1,65 @@
+# Traffic Analysis Report
+
+*Disclaimer: This report is based on the analysis of a sample video. All video timestamps represent elapsed seconds into the video recording, not actual clock time. Congestion observations provided in this report are estimates based on observed vehicle counts and density during the sample duration.*
+
+---
+
+### 1. Traffic Overview
+* **Data Source:** Sample video analysis.
+* **Total Recorded Vehicles:** 16
+* **Scope:** The analysis evaluates vehicle movement, classification, directional flow, and peak activity within the recorded sample footage.
+
+---
+
+### 2. Vehicle Type Distribution
+The breakdown of vehicles identified during the sample video analysis is as follows:
+* **Cars:** 9 vehicles
+* **Buses:** 6 vehicles
+* **Trucks:** 1 vehicle
+
+*Observation:* Passenger cars form the majority of the traffic volume, followed by a significant proportion of buses and a minor presence of heavy goods vehicles (trucks).
+
+---
+
+### 3. Traffic Volume Analysis
+* **Overall Volume:** A total of 16 vehicles passed through the observed segment during the video clip.
+* **Vehicle Mix:** 
+  * Light Vehicles (Cars): 9
+  * Large / Heavy Vehicles (Buses & Trucks): 7 (6 Buses, 1 Truck)
+* **Flow Density:** The flow consists of a mixed-traffic environment with a notable presence of public or heavy transport combined with private vehicles.
+
+---
+
+### 4. Peak Traffic Analysis
+* **Peak Traffic Interval:** 10 to 20 seconds (video time)
+* **Vehicles During Peak Interval:** 6 vehicles
+* **Peak Concentration:** 37.5% of the total recorded traffic (6 out of 16 vehicles) passed through the segment during this 10-second window.
+
+---
+
+### 5. Vehicle Direction Analysis
+Vehicle movement was categorized into two opposing flow directions:
+* **DOWN Direction:** 11 vehicles
+* **UP Direction:** 5 vehicles
+
+*Observation:* Traffic movement is predominantly oriented in the **DOWN** direction, accounting for approximately 68.75% of the total vehicle count.
+
+---
+
+### 6. Congestion Observations
+*(Note: The following observations are estimates derived from short-term density data.)*
+* **Directional Pressure:** Higher risk of localized queueing in the **DOWN** direction due to a higher volume of vehicles (11 vehicles) compared to the **UP** direction (5 vehicles).
+* **Interval Surge:** Moderate surge in density observed between **10 to 20 seconds**, where 6 vehicles entered the frame in a short window.
+* **Impact of Larger Vehicles:** The presence of 6 buses and 1 truck within a short sample frame may contribute to localized reduction in speed or temporary road occupancy during peak seconds.
+
+---
+
+### 7. Recommendations for Traffic Police
+* **Directional Signal Management:** Prioritize signal green-time or lane allotment for the **DOWN** direction to accommodate the higher vehicle demand observed.
+* **Heavy Vehicle Handling:** Ensure road geometry and stopping zones comfortably support larger vehicles, given that buses and trucks account for nearly half of the observed traffic volume.
+* **Surge Control:** Prepare traffic control measures to handle short, dense bursts of traffic similar to the surge recorded between **10 to 20 seconds**.
+
+---
+
+### 8. Conclusion
+The traffic analysis of the sample video reveals a total volume of 16 vehicles, characterized by a primary directional flow towards the **DOWN** vector (11 vehicles) and a peak flow window occurring between **10 to 20 seconds** into the recording. The traffic composition shows a high representation of buses alongside standard passenger cars. These findings provide baseline estimates for localized flow patterns during the sampled video duration.

@@ -1,0 +1,5 @@
+Vehicle Type,Manual Count,YOLO Count,Difference,Accuracy (%)
+Car,0,9,9,0.0
+Motorcycle,0,0,0,100.0
+Bus,0,6,6,0.0
+Truck,0,1,1,0.0

@@ -1,0 +1,6 @@
+Video Name,Car Manual,Car YOLO,Car Difference,Car Accuracy (%),Motorcycle Manual,Motorcycle YOLO,Motorcycle Difference,Motorcycle Accuracy (%),Bus Manual,Bus YOLO,Bus Difference,Bus Accuracy (%),Truck Manual,Truck YOLO,Truck Difference,Truck Accuracy (%),Manual Total,YOLO Total,Overall Accuracy (%)
+Test Video.mp4,0,23,23,N/A,0,0,0,100.0,0,1,1,N/A,0,5,5,N/A,0,29,N/A
+Test_video1.webm,0,2,2,N/A,0,0,0,100.0,0,5,5,N/A,0,0,0,100.0,0,7,N/A
+Test_video2.webm,0,2,2,N/A,0,0,0,100.0,0,0,0,100.0,0,1,1,N/A,0,3,N/A
+Test_video3.webm,0,29,29,N/A,0,0,0,100.0,0,1,1,N/A,0,0,0,100.0,0,30,N/A
+Test_video4.webm,0,12,12,N/A,0,0,0,100.0,0,0,0,100.0,0,0,0,100.0,0,12,N/A

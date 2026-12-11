@@ -1,0 +1,17 @@
+Vehicle ID,Vehicle Type,Direction,Video Time (seconds)
+29,Bus,DOWN,2.1
+5,Car,DOWN,4.24
+73,Car,DOWN,5.41
+122,Car,DOWN,7.24
+136,Bus,DOWN,9.04
+165,Car,DOWN,10.88
+22,Car,DOWN,12.95
+230,Bus,DOWN,16.75
+214,Car,UP,17.35
+247,Car,DOWN,17.48
+257,Truck,UP,18.89
+265,Bus,DOWN,22.16
+168,Car,DOWN,22.82
+318,Bus,UP,23.89
+320,Car,UP,23.89
+377,Bus,UP,28.4
